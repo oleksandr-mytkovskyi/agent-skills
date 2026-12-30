@@ -1,0 +1,21 @@
+{
+  "name": "agent-skills",
+  "version": "0.1.0",
+  "description": "Spec-driven development skills for Claude Code: spec, architect, tickets, implement, ship",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "agent-skills": "bin/agent-skills.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "skills"
+  ],
+  "engines": {
+    "node": ">=20.17"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
