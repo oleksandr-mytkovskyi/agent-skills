@@ -3,6 +3,7 @@ name: sdd-ship
 description: Verify a finished feature against its acceptance criteria, then commit it and open a pull request after the user confirms.
 argument-hint: "[feature]"
 disable-model-invocation: true
+allowed-tools: Read(~/.claude/skills/sdd-shared/**)
 ---
 
 # Ship a feature

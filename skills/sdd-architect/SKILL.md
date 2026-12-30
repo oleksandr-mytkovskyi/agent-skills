@@ -3,6 +3,7 @@ name: sdd-architect
 description: Design how an approved spec will be built in this codebase, and write architecture.md with the approach, changes, decisions and risks.
 argument-hint: "[feature]"
 disable-model-invocation: true
+allowed-tools: Read(~/.claude/skills/sdd-shared/**)
 ---
 
 # Design the architecture

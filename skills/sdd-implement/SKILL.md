@@ -3,6 +3,7 @@ name: sdd-implement
 description: Build one ticket from an approved ticket list, run its check and mark it done.
 argument-hint: "[feature] [ticket]"
 disable-model-invocation: true
+allowed-tools: Read(~/.claude/skills/sdd-shared/**)
 ---
 
 # Implement one ticket

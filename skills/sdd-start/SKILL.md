@@ -3,6 +3,7 @@ name: sdd-start
 description: Start spec-driven development in a project. Interviews the user about a new idea, or reads an existing codebase, then writes .sdd/project.md and a feature roadmap.
 argument-hint: "[idea]"
 disable-model-invocation: true
+allowed-tools: Read(~/.claude/skills/sdd-shared/**)
 ---
 
 # Start a project

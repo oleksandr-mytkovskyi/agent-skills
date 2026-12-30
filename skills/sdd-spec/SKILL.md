@@ -3,6 +3,7 @@ name: sdd-spec
 description: Write the spec for one feature, with scope, non-goals and testable acceptance criteria, in .sdd/features.
 argument-hint: "<feature idea or roadmap item>"
 disable-model-invocation: true
+allowed-tools: Read(~/.claude/skills/sdd-shared/**)
 ---
 
 # Write a spec

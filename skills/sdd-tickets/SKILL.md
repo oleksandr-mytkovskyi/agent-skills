@@ -3,6 +3,7 @@ name: sdd-tickets
 description: Split an approved architecture into small ordered tickets with dependencies, linked acceptance criteria and a check for each. Creates GitHub issues if sync is on.
 argument-hint: "[feature]"
 disable-model-invocation: true
+allowed-tools: Read(~/.claude/skills/sdd-shared/**)
 ---
 
 # Write tickets
